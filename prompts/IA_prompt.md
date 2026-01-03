@@ -1,0 +1,1 @@
+Je suis débutant HTML/CSS et on m'a donné un exercice. Il faut que tu crées une page web pour moi : le thème que je te donne c'est sur l'événementiel. je veux une page simple, ergonomique et facile à comprendre, et il faut que tu me passes le code HTML/CSS et détaillé

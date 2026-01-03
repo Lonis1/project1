@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <!-- Encodage + affichage correct sur mobile -->
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Eventia - Événementiel</title>
+
+  <!-- Lien vers le fichier CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+  <!-- =======================
+       1) HEADER (barre du haut)
+       ======================= -->
+  <header class="header">
+    <div class="container header__content">
+
+      <!-- Logo / Nom du site -->
+      <a class="logo" href="#accueil">Eventia</a>
+
+      <!-- Menu de navigation -->
+      <nav class="nav">
+        <a href="#evenements">Événements</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="btn btn--small">Contact</a>
+      </nav>
+
+    </div>
+  </header>
+
+
+  <!-- =======================
+       2) CONTENU PRINCIPAL
+       ======================= -->
+  <main id="accueil">
+
+    <!-- =======================
+         HERO : section d'accueil
+         ======================= -->
+    <section class="hero">
+      <div class="container hero__content">
+
+        <!-- Bloc texte à gauche -->
+        <div class="hero__text">
+          <h1>Organisez des événements mémorables</h1>
+
+          <p>
+            Une page simple pour présenter vos événements, vos services et permettre
+            aux visiteurs de vous contacter facilement.
+          </p>
+
+          <!-- Boutons principaux -->
+          <div class="hero__actions">
+            <a class="btn" href="#evenements">Voir les événements</a>
+            <a class="btn btn--outline" href="#contact">Demander un devis</a>
+          </div>
+
+          <!-- Petites stats (optionnelles mais sympa visuellement) -->
+          <div class="hero__stats">
+            <div class="stat">
+              <span class="stat__number">120+</span>
+              <span class="stat__label">événements</span>
+            </div>
+
+            <div class="stat">
+              <span class="stat__number">4,8/5</span>
+              <span class="stat__label">avis clients</span>
+            </div>
+
+            <div class="stat">
+              <span class="stat__number">24/7</span>
+              <span class="stat__label">support</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Carte à droite (mise en avant) -->
+        <aside class="hero__card">
+          <h2>Prochain événement</h2>
+          <p class="muted">Samedi 24 janvier — Paris</p>
+
+          <ul class="checklist">
+            <li>Accueil & badges</li>
+            <li>Conférence + networking</li>
+            <li>Catering inclus</li>
+          </ul>
+
+          <a class="btn btn--full" href="#contact">Réserver</a>
+        </aside>
+
+      </div>
+    </section>
+
+
+    <!-- =======================
+         SECTION ÉVÉNEMENTS
+         ======================= -->
+    <section id="evenements" class="section">
+      <div class="container">
+
+        <!-- Titre + sous-titre -->
+        <div class="section__head">
+          <h2>Événements à venir</h2>
+          <p class="muted">Une sélection claire avec des cartes lisibles.</p>
+        </div>
+
+        <!-- Grille de cartes -->
+        <div class="grid">
+
+          <article class="card">
+            <div class="card__tag">Conférence</div>
+            <h3>Tech & Créativité</h3>
+            <p class="muted">12 février — Lyon</p>
+            <p>Talks, ateliers, et rencontres pour booster vos projets.</p>
+
+            <div class="card__footer">
+              <span class="price">Dès 19€</span>
+              <a class="link" href="#contact">Infos</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__tag">Soirée</div>
+            <h3>Afterwork Networking</h3>
+            <p class="muted">28 février — Paris</p>
+            <p>Un format détente pour échanger et rencontrer du monde.</p>
+
+            <div class="card__footer">
+              <span class="price">Entrée libre</span>
+              <a class="link" href="#contact">Infos</a>
+            </div>
+          </article>
+
+          <article class="card">
+            <div class="card__tag">Mariage</div>
+            <h3>Portes Ouvertes Mariage</h3>
+            <p class="muted">10 mars — Bordeaux</p>
+            <p>Déco, traiteurs, DJ, photobooth : testez tout en une journée.</p>
+
+            <div class="card__footer">
+              <span class="price">Gratuit</span>
+              <a class="link" href="#contact">Infos</a>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- =======================
+         SECTION SERVICES
+         ======================= -->
+    <section id="services" class="section section--alt">
+      <div class="container">
+
+        <div class="section__head">
+          <h2>Nos services</h2>
+          <p class="muted">Une liste simple et efficace (2 colonnes).</p>
+        </div>
+
+        <div class="grid grid--2">
+          <div class="info">
+            <h3>Organisation complète</h3>
+            <p>Planning, prestataires, budget et déroulé.</p>
+          </div>
+
+          <div class="info">
+            <h3>Scénographie & déco</h3>
+            <p>Ambiance, lumière, mobilier, signalétique.</p>
+          </div>
+
+          <div class="info">
+            <h3>Accueil & billetterie</h3>
+            <p>Inscriptions, QR codes, badges, entrées.</p>
+          </div>
+
+          <div class="info">
+            <h3>Technique & animation</h3>
+            <p>Son, vidéo, DJ, photobooth, scène.</p>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+
+    <!-- =======================
+         SECTION CONTACT (FORM)
+         ======================= -->
+    <section id="contact" class="section">
+      <div class="container">
+
+        <div class="section__head">
+          <h2>Contact</h2>
+          <p class="muted">Un formulaire clair et lisible.</p>
+        </div>
+
+        <form class="form">
+          <!-- 1ère ligne : Nom / Email -->
+          <div class="form__row">
+            <div class="field">
+              <label for="nom">Nom</label>
+              <input id="nom" type="text" placeholder="Votre nom" required />
+            </div>
+
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" type="email" placeholder="ex: contact@mail.com" required />
+            </div>
+          </div>
+
+          <!-- 2ème ligne : Type / Date -->
+          <div class="form__row">
+            <div class="field">
+              <label for="type">Type d’événement</label>
+              <select id="type" required>
+                <option value="">Sélectionner…</option>
+                <option>Conférence</option>
+                <option>Soirée</option>
+                <option>Mariage</option>
+                <option>Lancement produit</option>
+                <option>Autre</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="date">Date souhaitée</label>
+              <input id="date" type="date" />
+            </div>
+          </div>
+
+          <!-- Message -->
+          <div class="field">
+            <label for="message">Message</label>
+            <textarea id="message" rows="5" placeholder="Décrivez votre besoin..." required></textarea>
+          </div>
+
+          <button class="btn" type="submit">Envoyer</button>
+
+          <p class="muted small">
+            (Info) Sans JavaScript / serveur, le formulaire ne “transmet” pas réellement.
+          </p>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- =======================
+       3) FOOTER
+       ======================= -->
+  <footer class="footer">
+    <div class="container footer__content">
+      <p>© 2026 Eventia — Événementiel</p>
+
+      <div class="footer__links">
+        <a href="#accueil">Haut de page</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
